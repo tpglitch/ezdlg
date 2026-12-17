@@ -1,0 +1,13 @@
+[package]
+name = "ezdlg"
+description = "Easy dialogs and simple user input"
+license = "GPL-3.0-only"
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/tpglitch/ezdlg"
+
+keywords = ["dialog", "input"]
+categories = ["gui"]
+
+[dependencies]
+rustydialogs = "0.5.0"
